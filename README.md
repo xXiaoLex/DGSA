@@ -15,4 +15,7 @@ dgl: 2.4.0+cu124
 `python RL_model.py --data_name <data_name>`
 
 ## Evaluation
+
+The trained weights for DGSA are available on [Google Drive](https://drive.google.com/drive/folders/1zqeGAho0iSB5uVauS6QJECQj5sihSXj7?usp=sharing).
+
 `python evaluate_coverage.py --data_name <data_name> --load_rl_epoch <checkpoint_epoch>`
